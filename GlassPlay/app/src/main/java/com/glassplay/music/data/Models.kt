@@ -5,7 +5,7 @@ import org.json.JSONObject
 
 /** Put your free Jamendo client id here (https://devportal.jamendo.com). */
 object Config {
-    const val JAMENDO_CLIENT_ID = "PUT_YOUR_CLIENT_ID_HERE"
+    const val JAMENDO_CLIENT_ID = "08451938"
 
     /** true = online features (search/stream/download) work only on wifi. false = any internet. */
     const val ONLY_WIFI = true
